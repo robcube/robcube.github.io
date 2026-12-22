@@ -88,3 +88,11 @@ Trust grows when the loop proves itself.
 - [Redshift adds rg.large and rg.12xlarge](https://aws.amazon.com/about-aws/whats-new/2026/07/amazon-redshift-adds-rg-large-12xlarge-instance-sizes/)
 - [Redshift support for Apache Iceberg v3](https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-redshift-supports-apache-iceberg-v3/)
 - [Amazon Athena pricing](https://aws.amazon.com/athena/pricing/)
+
+<section style="background:#e1ece8;padding:25px;margin-top:40px;border-left:4px solid #087a7c">
+<img src="/assets/rob-koch-banner.jpg" alt="Rob Koch keynoting at KubeCon Europe 2025 in London and receiving the 2026 Now Go Build Award from Dr. Werner Vogels at AWS re:Invent" style="width:100%;border-radius:8px;margin-bottom:15px">
+<h2 style="font-size:24px;margin-top:0">Book Rob to speak</h2>
+<p>Rob Koch is available to speak on AI-assisted work, data platforms, and accessibility in tech for conferences, corporate events, and professional summits. He is an AWS Data Hero, 2026 Now Go Build Award winner, and co-chair of the CNCF Deaf and Hard of Hearing Working Group.</p>
+<p>For speaking inquiries, <a href="https://www.linkedin.com/in/robkoch">connect with Rob on LinkedIn</a>.</p>
+<p><a href="/assets/speaker-kit.pdf" style="display:inline-block;background:#087a7c;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:bold">Download speaker kit (PDF)</a></p>
+</section>

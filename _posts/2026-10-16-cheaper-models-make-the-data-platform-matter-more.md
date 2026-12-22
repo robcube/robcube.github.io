@@ -111,3 +111,11 @@ If anything, they make those things more important.
 - [Amazon Redshift RG features](https://aws.amazon.com/redshift/features/rg/)
 - [Redshift Serverless](https://aws.amazon.com/redshift/redshift-serverless/)
 - [Redshift data sharing](https://docs.aws.amazon.com/redshift/latest/dg/datashare-overview.html)
+
+<section style="background:#e1ece8;padding:25px;margin-top:40px;border-left:4px solid #087a7c">
+<img src="/assets/rob-koch-banner.jpg" alt="Rob Koch keynoting at KubeCon Europe 2025 in London and receiving the 2026 Now Go Build Award from Dr. Werner Vogels at AWS re:Invent" style="width:100%;border-radius:8px;margin-bottom:15px">
+<h2 style="font-size:24px;margin-top:0">Book Rob to speak</h2>
+<p>Rob Koch is available to speak on AI-assisted work, data platforms, and accessibility in tech for conferences, corporate events, and professional summits. He is an AWS Data Hero, 2026 Now Go Build Award winner, and co-chair of the CNCF Deaf and Hard of Hearing Working Group.</p>
+<p>For speaking inquiries, <a href="https://www.linkedin.com/in/robkoch">connect with Rob on LinkedIn</a>.</p>
+<p><a href="/assets/speaker-kit.pdf" style="display:inline-block;background:#087a7c;color:#fff;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:bold">Download speaker kit (PDF)</a></p>
+</section>
