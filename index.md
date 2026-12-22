@@ -3,12 +3,13 @@ layout: home
 title: ""
 ---
 
+<img src="/assets/rob-koch-banner.jpg" alt="Rob Koch keynoting at KubeCon Europe 2025 in London and receiving the 2026 Now Go Build Award from Dr. Werner Vogels at AWS re:Invent" style="width:100%;border-radius:8px;margin-bottom:20px">
+
 ## Hi, I'm Rob Koch
 
 I'm an [AWS Data Hero](https://builder.aws.com) and cloud/data technology consultant at [Slalom](https://www.slalom.com). I speak on AI, data platforms, and accessibility in tech, and I co-chair the [CNCF Deaf and Hard of Hearing Working Group](https://contribute.cncf.io).
 
 <section style="background:#087a7c;color:#fff;padding:25px;margin-top:30px;border-radius:8px;overflow:hidden">
-<img src="/assets/rob-koch-headshot.jpg" alt="Rob Koch" style="float:right;width:160px;max-width:40%;border-radius:8px;margin:0 0 15px 20px">
 <h2 style="font-size:28px;margin-top:0;color:#fff">2026 Now Go Build Award Winner</h2>
 <p>At the AWS re:Invent 2026 Developer Keynote, Amazon CTO Dr. Werner Vogels presented me with the 2026 Now Go Build Award, honoring a single builder each year, for sign language recognition work making a real difference for deaf and neurodivergent communities.</p>
 <p>My agent-assisted migration of about 150 single-point-of-failure cache instances to a highly available alternative was featured in the keynote community stories segment.</p>
