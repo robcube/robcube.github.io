@@ -107,3 +107,25 @@ If everyone waits ten minutes for my interpreter to get upstairs, the meeting st
 If they go ahead without me, the meeting starts on time. They just miss out on my contributions. I mean, I add a LOT of value.
 
 So why do we count the ten minutes everyone spends waiting for me, but not the ten minutes of the meeting I miss?
+
+## Sources
+
+### The Dutch court case
+
+- [Amsterdam District Court — Interim order on sales of Meta glasses, December 24, 2026 (Dutch)](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden)
+- [Offlimits and Firewall — Proposed accessibility exemption, page 41 (Dutch PDF)](https://www.rechtspraak.nl/binaries/_rts_1792757115878/content/assets/wamca/2026/stichting-offlimits-en-stichting-firewall-tegen-meta-en-luxottica.pdf#page=41)
+
+### Smart glasses, pricing and accessibility
+
+- [Meta — Ray-Ban Meta Gen 2 launch and U.S. pricing (2025)](https://about.fb.com/news/2025/09/ray-ban-meta-gen-2-better-battery-life-video-capture/)
+- [Envision — Glasses editions and Home Edition pricing (2023)](https://www.letsenvision.com/blog/envision-glasses-editions-launch)
+- [Meta — Be My Eyes volunteer assistance on Ray-Ban Meta glasses](https://about.fb.com/news/2025/05/advancing-accessibility-meta/)
+- [Meta — How blind users read menus with AI glasses](https://about.fb.com/news/2026/05/meta-ai-wearables-changing-the-game-for-disabled-people/)
+
+### ASL, interpreting and inclusive events
+
+- [Lifeprint — American Sign Language, Lesson 01 (video)](https://www.lifeprint.com/asl101/lessons/lesson01.htm#gsc.tab=0)
+- [NAD–RID — Code of Professional Conduct, Section 1.0 on confidentiality (PDF)](https://rid.org/wp-content/uploads/2023/03/NAD_RID-Code-of-Professional-Conduct-508-Accessible.pdf#page=3)
+- [CNCF — Inclusive conferences for Deaf and hard of hearing attendees](https://contribute.cncf.io/projects/best-practices/accessibility/deaf-and-hard-of-hearing/conference-best-practices/)
+- [CNCF — Interviewing Deaf or hard of hearing candidates](https://contribute.cncf.io/projects/best-practices/accessibility/deaf-and-hard-of-hearing/interviewing/)
+- [CNCF — Inclusive events for blind and visually impaired attendees](https://contribute.cncf.io/projects/best-practices/accessibility/blind-and-visually-impaired/best-practices-for-inclusive-events-for-blind-and-visually-impaired-attendees/)
