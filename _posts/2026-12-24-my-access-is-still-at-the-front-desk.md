@@ -10,7 +10,11 @@ At some client sites, my sign language interpreter needs security clearance. Whe
 
 The meeting starts. My access is still at the front desk.
 
-I’m deaf, and I use an American Sign Language (ASL) interpreter to help me communicate with hearing people at the office. While I’m downstairs waiting for security to let my interpreter through, I’m already missing part of the conversation upstairs!
+I’m deaf, and I use an American Sign Language (ASL) interpreter to help me communicate with hearing people at the office.
+
+(Curious about ASL? Here’s [my favorite first lesson video](https://www.lifeprint.com/asl101/lessons/lesson01.htm#gsc.tab=0).)
+
+While I’m downstairs waiting for security to let my interpreter through, I’m already missing part of the conversation upstairs!
 
 Interpreters are not a security hole. They’re bound by something I consider much more powerful than an NDA. It’s called [client confidentiality](https://rid.org/wp-content/uploads/2023/03/NAD_RID-Code-of-Professional-Conduct-508-Accessible.pdf#page=3).
 
